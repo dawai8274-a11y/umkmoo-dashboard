@@ -1,0 +1,6 @@
+{
+  "name": "UMKMOO Dashboard",
+  "description": "Dashboard Kasir UMKM dengan validasi stok Supabase dan pengecekan batasan produk berbasis AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
